@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nisarg Shah | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/4b8b0b9f1a.js" crossorigin="anonymous"></script>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#0f0f0f;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+#particles-js{
+  position:fixed;
+  width:100%;
+  height:100%;
+  z-index:-1;
+}
+
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(15,15,15,0.85);
+  backdrop-filter:blur(10px);
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  z-index:1000;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:25px;
+  font-weight:500;
+  transition:.3s;
+}
+
+nav a:hover{
+  color:#00bfff;
+}
+
+section{
+  padding:120px 10%;
+  min-height:100vh;
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s ease;
+}
+
+section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.hero-text h1{
+  font-size:48px;
+}
+
+.typing{
+  color:#00bfff;
+  font-size:22px;
+  margin-top:10px;
+  height:30px;
+}
+
+.hero-text p{
+  margin-top:20px;
+  max-width:500px;
+  line-height:1.6;
+}
+
+.btn{
+  margin-top:25px;
+  padding:12px 25px;
+  background:#00bfff;
+  color:#000;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+  margin-right:10px;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:#fff;
+}
+
+.hero img{
+  width:300px;
+  border-radius:20px;
+  box-shadow:0 0 40px rgba(0,191,255,0.4);
+}
+
+.section-title{
+  font-size:36px;
+  margin-bottom:40px;
+  color:#00bfff;
+}
+
+.skills ul{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+
+.skills li{
+  list-style:none;
+  background:#1a1a1a;
+  padding:15px;
+  border-radius:10px;
+  transition:.3s;
+}
+
+.skills li:hover{
+  background:#00bfff;
+  color:#000;
+}
+
+.project, .experience-card{
+  background:#1a1a1a;
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:20px;
+  transition:.3s;
+}
+
+.project:hover, .experience-card:hover{
+  transform:translateY(-8px);
+  background:#222;
+}
+
+.experience-card h3{
+  color:#00bfff;
+}
+
+.experience-card ul{
+  margin-top:10px;
+  padding-left:20px;
+}
+
+.social-icons a{
+  color:#fff;
+  font-size:24px;
+  margin-right:20px;
+  transition:.3s;
+}
+
+.social-icons a:hover{
+  color:#00bfff;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#000;
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+  <div><strong>Nisarg Shah</strong></div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero show">
+  <div class="hero-text">
+    <h1>Nisarg Shaileshkumar Shah</h1>
+    <div class="typing" id="typing"></div>
+    <p>MSc Computer Science student passionate about Artificial Intelligence, Cloud Computing and scalable systems.</p>
+
+    <button class="btn" onclick="document.getElementById('projects').scrollIntoView()">View Projects</button>
+    <a href="NisargShah_Cv.pdf" download>
+      <button class="btn">Download CV</button>
+    </a>
+  </div>
+
+  <img src="NisargShah.jpg" alt="Nisarg Shah">
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p>MSc Computer Science student at the University of East London combining technical expertise with real-world business leadership experience. Ranked 1st in final semester and 2nd overall in undergraduate studies.</p>
+</section>
+
+<section id="skills" class="skills">
+  <h2 class="section-title">Core Skills</h2>
+  <ul>
+    <li>Python</li>
+    <li>Java</li>
+    <li>SQL</li>
+    <li>HTML / CSS / JavaScript</li>
+    <li>Machine Learning</li>
+    <li>Cloud Computing</li>
+    <li>Big Data Analysis</li>
+    <li>Team Leadership</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="project">
+    <h3>Driver Drowsiness Detection</h3>
+    <p>ML-based real-time detection system using computer vision and deep learning techniques.</p>
+  </div>
+
+  <div class="project">
+    <h3>Facial Detection System using AI</h3>
+    <p>End-to-end AI-powered face detection and recognition system.</p>
+  </div>
+
+  <div class="project">
+    <h3>Tours & Travels Booking System</h3>
+    <p>Complete booking system with backend logic and functional UI.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="section-title">Professional Experience</h2>
+
+  <div class="experience-card">
+    <h3>Business & Operations Executive – Marg Marketing (2021 – 2025)</h3>
+    <ul>
+      <li>Managed banking operations, vendor payments, and client transactions</li>
+      <li>Prepared quotations and maintained financial records</li>
+      <li>Strengthened long-term client relationships</li>
+      <li>Identified new business opportunities</li>
+      <li>Improved operational efficiency</li>
+    </ul>
+  </div>
+
+  <div class="experience-card">
+    <h3>Student Researcher & Project Lead – YTIET (2023 – 2025)</h3>
+    <ul>
+      <li>Led AI and Machine Learning research projects</li>
+      <li>Assigned tasks and ensured timely delivery</li>
+      <li>Presented research findings confidently</li>
+      <li>Demonstrated strong leadership and planning</li>
+    </ul>
+  </div>
+
+  <div class="experience-card">
+    <h3>Web Developer Intern – Cognifyz Technologies (2025)</h3>
+    <ul>
+      <li>Developed responsive web components</li>
+      <li>Implemented real client features</li>
+      <li>Improved UI responsiveness</li>
+    </ul>
+  </div>
+
+  <div class="experience-card">
+    <h3>Web Developer Intern – Sahu Technologies (2021)</h3>
+    <ul>
+      <li>Designed responsive web pages</li>
+      <li>Improved performance and usability</li>
+      <li>Worked on debugging and testing</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <p>Email: shahnisarg142@gmail.com</p>
+  <p>Location: London, UK</p>
+
+  <div class="social-icons">
+    <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/YOUR-GITHUB" target="_blank"><i class="fab fa-github"></i></a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Nisarg Shah | All Rights Reserved
+</footer>
+
+<script>
+const textArray = ["MSc Computer Science Student", "AI & Cloud Enthusiast", "Business & Tech Leader"];
+let typingElement = document.getElementById("typing");
+let textIndex = 0;
+let charIndex = 0;
+
+function type() {
+  if (charIndex < textArray[textIndex].length) {
+    typingElement.innerHTML += textArray[textIndex].charAt(charIndex);
+    charIndex++;
+    setTimeout(type, 70);
+  } else {
+    setTimeout(erase, 1500);
+  }
+}
+
+function erase() {
+  if (charIndex > 0) {
+    typingElement.innerHTML = textArray[textIndex].substring(0, charIndex-1);
+    charIndex--;
+    setTimeout(erase, 40);
+  } else {
+    textIndex = (textIndex + 1) % textArray.length;
+    setTimeout(type, 200);
+  }
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+  if(textArray.length) setTimeout(type, 500);
+});
+
+const sections = document.querySelectorAll("section");
+window.addEventListener("scroll", () => {
+  sections.forEach(sec => {
+    const top = window.scrollY;
+    const offset = sec.offsetTop - 400;
+    if(top > offset){
+      sec.classList.add("show");
+    }
+  });
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 60 },
+    size: { value: 3 },
+    move: { speed: 1 },
+    line_linked: { enable: true },
+  }
+});
+</script>
+
+</body>
+</html>
